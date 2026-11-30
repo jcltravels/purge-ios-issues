@@ -16,7 +16,6 @@ The app's source code is not kept here.
 | Recommend Purge to a church, mosque, synagogue, school or ministry | [Organization partnership](../../issues/new?template=organization.yml) |
 | Ask a question | [Discussions / question](../../issues/new?template=question.yml) |
 | Report a way to **get around** the filter | **Do not open a public issue.** Use [private security reporting](../../security/advisories/new) so the bypass isn't shared before it's fixed. |
-| Contact us privately | In the app: **Settings → Help & feedback → Contact us** |
 
 Before posting, search the [existing issues](../../issues?q=is%3Aissue). Adding a 👍
 to an existing request helps us decide what to build next.
